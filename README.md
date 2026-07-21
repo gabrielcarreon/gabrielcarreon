@@ -1,39 +1,144 @@
 <div align="center">
   <img src="https://github.com/gabrielcarreon/gabrielcarreon/blob/main/assets/bg.gif" alt="header"/>
 </div>
+
+<h1 align="center">Hi 👋, I'm Gabriel Carreon</h1>
+
 <p align="center">
-  <samp>
-    👋 Hi, I'm Gabriel
-
-I'm a Software Engineer with 3+ years of experience in the Laravel ecosystem. I enjoy building scalable web applications, writing clean and maintainable code, and continuously improving system performance and security.
-
-I love exploring different IT domains—ranging from backend development and system design to cybersecurity and machine learning—always eager to learn and grow as a developer.
-  </samp>
-  <br> <br>
-  <img src="https://komarev.com/ghpvc/?username=gabrielcarreon" alt="https://github.com/gabrielcarreon" />
+  <b>Full-Stack Software Engineer | Laravel • React • Python • AI Engineering</b>
 </p>
 
-<hr>
-
-<h2 align="center"> 🛠️ My Techstack </h2>
 <p align="center">
-  <img src="https://img.shields.io/badge/laravel-%23FF2D20.svg?&style=for-the-badge&logo=laravel&logoColor=white" />&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/react%20-%2300D9FF.svg?&style=for-the-badge&logo=react&logoColor=white" />&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/python%20-%231572B6.svg?&style=for-the-badge&logo=python&logoColor=yellow" />&nbsp;&nbsp;
-</p>
-<p align="center">PHP, Laravel, Javascript, Typescript, React, Python, Django, Docker, Git, Scikit-learn, OpenAI API, JQuery, TailwindCSS.</p>
-
-<hr>
-
-<h2  align="center">Contacts</h2>
-<p align="center">
-  <a target="_blank"href="https://www.linkedin.com/in/gabrielolivercarreon/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:gabriel.oliver.carreon@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  Passionate about building scalable applications, designing maintainable systems, and leveraging AI to solve real-world problems.
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gabrielcarreon" alt="Profile Views"/>
+</p>
 
+---
 
+## 🚀 About Me
 
+* 💼 Full-Stack Software Engineer with 3+ years of professional experience.
+* 🏗️ Specialized in building web applications using Laravel, React, and modern development practices.
+* 🤖 Currently exploring AI Engineering, Retrieval-Augmented Generation (RAG), and workflow automation.
+* 🔒 Interested in System Design, Cybersecurity, Cloud, and DevOps.
+* 📈 Passionate about improving application performance, scalability, and developer experience.
+* 🌱 Continuously learning technologies related to Machine Learning, Distributed Systems, and Software Architecture.
 
+---
 
+## 🛠️ Tech Stack
 
+### Languages
+
+* PHP
+* Python
+* JavaScript
+* TypeScript
+* SQL
+
+### Backend
+
+* Laravel
+* Django
+* FastAPI
+* REST APIs
+* gRPC
+
+### Frontend
+
+* React
+* TailwindCSS
+* JQuery
+* HTML/CSS
+
+### Databases
+
+* MySQL
+* PostgreSQL
+* Microsoft SQL Server
+* Redis
+
+### DevOps & Tools
+
+* Docker
+* Git
+* Linux
+* AWS (Fundamentals)
+* Jira
+* Postman
+
+### AI & Machine Learning
+
+* OpenAI API
+* LangChain
+* Ollama
+* PGVector
+* Scikit-learn
+* RAG Pipelines
+* n8n Automation
+
+---
+
+## 📌 Featured Projects
+
+### AI Resume Builder
+
+> An AI-powered resume builder that uses Retrieval-Augmented Generation (RAG) to tailor resumes based on job descriptions, certifications, and professional experience.
+
+### HR Policy Lookup Assistant
+
+> Developed a RAG-based HR policy assistant that enables employees to retrieve company policies using natural language queries.
+
+### Document Request System
+
+> Designed and developed a workflow-driven document request platform with support for dynamic validation, approvals, and multi-department processes.
+
+### Microservices Platform
+
+> Built and maintained services for authentication, registrar, finance, and HR systems with a focus on API design, scalability, and maintainability.
+
+---
+
+## 🎯 Current Focus
+
+* AI Engineering & Agentic Workflows
+* Cloud & DevOps
+* Scalable System Design
+* Machine Learning Applications
+* Security Best Practices
+* Open Source Contributions
+
+---
+
+## 📫 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gabrielolivercarreon/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:gabriel.oliver.carreon@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielcarreon&show_icons=true&theme=transparent"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielcarreon&layout=compact&theme=transparent"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielcarreon&theme=transparent"/>
+</p>
+
+---
+
+<p align="center">
+  <i>"Building reliable software today while exploring the future of AI and intelligent systems."</i>
+</p>
