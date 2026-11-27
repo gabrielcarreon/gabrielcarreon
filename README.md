@@ -1,144 +1,55 @@
 <div align="center">
-  <img src="https://github.com/gabrielcarreon/gabrielcarreon/blob/main/assets/bg.gif" alt="header"/>
+  <img src="https://github.com/gabrielcarreon/gabrielcarreon/blob/main/assets/bg.gif?raw=true" alt="Header" width="100%"/>
+
+  <h1>Gabriel Carreon</h1>
+  <p><b>Full-Stack Software Engineer</b> · Laravel · React · Python · AI Engineering</p>
+
+  <a href="https://www.linkedin.com/in/gabrielolivercarreon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:gabriel.oliver.carreon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=gabrielcarreon&style=flat-square&color=555555" alt="Profile views"/>
 </div>
 
-<h1 align="center">Hi 👋, I'm Gabriel Carreon</h1>
-
-<p align="center">
-  <b>Full-Stack Software Engineer | Laravel • React • Python • AI Engineering</b>
-</p>
-
-<p align="center">
-  Passionate about building scalable applications, designing maintainable systems, and leveraging AI to solve real-world problems.
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielcarreon" alt="Profile Views"/>
-</p>
-
 ---
 
-## 🚀 About Me
+## About
 
-* 💼 Full-Stack Software Engineer with 3+ years of professional experience.
-* 🏗️ Specialized in building web applications using Laravel, React, and modern development practices.
-* 🤖 Currently exploring AI Engineering, Retrieval-Augmented Generation (RAG), and workflow automation.
-* 🔒 Interested in System Design, Cybersecurity, Cloud, and DevOps.
-* 📈 Passionate about improving application performance, scalability, and developer experience.
-* 🌱 Continuously learning technologies related to Machine Learning, Distributed Systems, and Software Architecture.
+I'm a full-stack engineer with 3+ years of professional experience building scalable, maintainable web applications, mostly with Laravel and React. Lately I've been working in AI engineering: retrieval-augmented generation (RAG), agentic workflows, and automation that solves real business problems.
 
----
+I care about performance, clean system design, security, and a good developer experience.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### Languages
+| Area | Tools |
+| --- | --- |
+| **Languages** | PHP, Python, JavaScript, TypeScript, SQL |
+| **Backend** | Laravel, Django, FastAPI, REST, gRPC |
+| **Frontend** | React, Tailwind CSS, jQuery, HTML/CSS |
+| **Databases** | MySQL, PostgreSQL, SQL Server, Redis |
+| **AI / ML** | OpenAI API, LangChain, Ollama, pgvector, scikit-learn, n8n |
+| **DevOps & Tools** | Docker, Git, Linux, AWS (fundamentals), Jira, Postman |
 
-* PHP
-* Python
-* JavaScript
-* TypeScript
-* SQL
+## Featured Work
 
-### Backend
+**AI Resume Builder**: A RAG-powered tool that tailors resumes to a job description using your certifications and experience.
 
-* Laravel
-* Django
-* FastAPI
-* REST APIs
-* gRPC
+**HR Policy Assistant**: A RAG assistant that lets employees look up company policy in plain language.
 
-### Frontend
+**Document Request System**: A workflow-driven platform for document requests, with dynamic validation, approvals, and multi-department routing.
 
-* React
-* TailwindCSS
-* JQuery
-* HTML/CSS
+**Microservices Platform**: Authentication, registrar, finance, and HR services built with a focus on API design, scalability, and maintainability.
 
-### Databases
+## Current Focus
 
-* MySQL
-* PostgreSQL
-* Microsoft SQL Server
-* Redis
+- AI engineering and agentic workflows
+- Cloud, DevOps, and scalable system design
+- Applied machine learning
+- Security best practices and open source
 
-### DevOps & Tools
+## GitHub Stats
 
-* Docker
-* Git
-* Linux
-* AWS (Fundamentals)
-* Jira
-* Postman
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gabrielcarreon&show_icons=true&hide_border=true&theme=transparent" alt="GitHub stats"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielcarreon&layout=compact&hide_border=true&theme=transparent" alt="Top languages"/>
+</div>
 
-### AI & Machine Learning
-
-* OpenAI API
-* LangChain
-* Ollama
-* PGVector
-* Scikit-learn
-* RAG Pipelines
-* n8n Automation
-
----
-
-## 📌 Featured Projects
-
-### AI Resume Builder
-
-> An AI-powered resume builder that uses Retrieval-Augmented Generation (RAG) to tailor resumes based on job descriptions, certifications, and professional experience.
-
-### HR Policy Lookup Assistant
-
-> Developed a RAG-based HR policy assistant that enables employees to retrieve company policies using natural language queries.
-
-### Document Request System
-
-> Designed and developed a workflow-driven document request platform with support for dynamic validation, approvals, and multi-department processes.
-
-### Microservices Platform
-
-> Built and maintained services for authentication, registrar, finance, and HR systems with a focus on API design, scalability, and maintainability.
-
----
-
-## 🎯 Current Focus
-
-* AI Engineering & Agentic Workflows
-* Cloud & DevOps
-* Scalable System Design
-* Machine Learning Applications
-* Security Best Practices
-* Open Source Contributions
-
----
-
-## 📫 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/gabrielolivercarreon/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:gabriel.oliver.carreon@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielcarreon&show_icons=true&theme=transparent"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielcarreon&layout=compact&theme=transparent"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielcarreon&theme=transparent"/>
-</p>
-
----
-
-<p align="center">
-  <i>"Building reliable software today while exploring the future of AI and intelligent systems."</i>
-</p>
+<p align="center"><i>Building reliable software today while exploring what intelligent systems can do tomorrow.</i></p>
