@@ -11,7 +11,7 @@
 
 ## About
 
-I'm a full-stack engineer with 3+ years of professional experience building scalable, maintainable web applications, mostly with Laravel and React. Lately I've been working in AI engineering: retrieval-augmented generation (RAG), agentic workflows, and automation that solves real business problems.
+I'm a full-stack engineer with 5+ years of professional experience building scalable, maintainable web applications, mostly with Laravel and React. Lately I've been working in AI engineering: retrieval-augmented generation (RAG), agentic workflows, and automation that solves real business problems.
 
 I care about performance, clean system design, security, and a good developer experience.
 
