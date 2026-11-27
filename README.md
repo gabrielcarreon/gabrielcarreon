@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="https://github.com/gabrielcarreon/gabrielcarreon/blob/main/assets/bg.gif?raw=true" alt="Header" width="100%"/>
-
   <h1>Gabriel Carreon</h1>
   <p><b>Full-Stack Software Engineer</b> · Laravel · React · Python · AI Engineering</p>
 
