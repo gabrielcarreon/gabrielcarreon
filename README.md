@@ -4,6 +4,7 @@
 
   <a href="https://www.linkedin.com/in/gabrielolivercarreon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:gabriel.oliver.carreon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.gabrielcarreon.dev/">Site</a>
   <img src="https://komarev.com/ghpvc/?username=gabrielcarreon&style=flat-square&color=555555" alt="Profile views"/>
 </div>
 
